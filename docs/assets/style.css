@@ -13,7 +13,8 @@
 html { height: 100%; }
 html, body { margin: 0; }
 body {
-  background: radial-gradient(120% 60% at 50% 0%, rgba(59, 91, 253, .4), transparent 60%), var(--bg);
+  /* glow only once at the top (one screen high, not repeated), then plain background - also on long pages */
+  background: radial-gradient(120% 60% at 50% 0%, rgba(59, 91, 253, .4), transparent 60%) 50% 0 / 100% 100vh no-repeat, var(--bg);
   color: var(--text);
   font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   min-height: 100%;
