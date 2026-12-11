@@ -150,3 +150,19 @@
     .catch(fallback)
     .then(function () { if (timer) clearTimeout(timer); });
 })();
+
+// Hinweis nach dem Druck auf den Download-Knopf: kurz erklären, dass Android die Installation erst erlauben muss.
+// Der Download selbst läuft ganz normal weiter; es wird nichts gespeichert.
+(function () {
+  "use strict";
+  var modal = document.getElementById("hintModal");
+  var dl = document.getElementById("dl");
+  var ok = document.getElementById("hintOk");
+  if (!modal || !dl || !ok) return;
+  function open() { modal.hidden = false; modal.classList.add("open"); ok.focus(); }
+  function close() { modal.classList.remove("open"); modal.hidden = true; dl.focus(); }
+  dl.addEventListener("click", function () { setTimeout(open, 250); });
+  ok.addEventListener("click", close);
+  modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && modal.classList.contains("open")) close(); });
+})();
