@@ -27,6 +27,7 @@ Bitte **nicht** öffentlich als GitHub-Issue, sondern per E-Mail an arthurtschik
 - Option „Abwesenheit neutral erfassen“: „Entschuldigt“ statt „Krank“, damit keine Gesundheitsangaben entstehen.
 - „Vollständig löschen“ entfernt ein Kind samt aller erfassten Anwesenheiten (Art. 17 DSGVO).
 - Exporte mit „krank“-Einträgen zeigen einen Hinweis zur vertraulichen Weitergabe.
+- Drucken: Die Tabelle wird in einer eigenen WebView ohne JavaScript, Netzwerk- und Dateizugriff aufgebaut und an das Android-Druckmenü übergeben; was danach passiert, bestimmt der gewählte Druckdienst.
 - Geteilte Excel-Dateien liegen nur kurz im privaten App-Cache; Lesezugriff erhält nur die beim Teilen gewählte App, beim nächsten Teilen bzw. App-Start wird die Datei gelöscht.
 
 ## Update-Kette
